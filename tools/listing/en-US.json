@@ -1,0 +1,64 @@
+{
+  "territories": [
+    "US",
+    "GB",
+    "CA",
+    "AU",
+    "NZ",
+    "IE",
+    "SG",
+    "IN",
+    "ZA"
+  ],
+  "name": "NB Classic: Retro Film Camera",
+  "subtitle": "Vintage 35mm & Analog Filters",
+  "keywords": "disposable,instant,grain,light leak,date stamp,half frame,cam,aesthetic,y2k,90s,darkroom,old,effect",
+  "promotionalText": "Wind on, shoot, wind on. A 1970s rangefinder in your pocket with 13 original film stocks, grain, light leaks and the orange date stamp. No watermark, no ads.",
+  "description": "NB Classic is a retro film camera for iPhone that looks and handles like a 1970s rangefinder. Load a roll, wind on with your thumb, shoot, and watch the frame counter turn. Every frame develops with real film character: colour, grain, halation and the orange date stamp.\n\n13 ORIGINAL FILM STOCKS\n• Three free stocks to start: warm everyday colour, cool street colour and classic black & white\n• Cine 800T: tungsten movie film that glows red around lights\n• Faded '98: an expired roll found in a drawer, magenta casts and all\n• Instant Color and Instant Mono, with the white instant-print border\n• Plus portrait, slide, summer, cross-processed, sepia and pushed black & white stocks\nWhat you see in the viewfinder is exactly what develops.\n\nA CAMERA YOU CAN FEEL\n• A thumb-wound advance lever, knurled dials and a chrome shutter release\n• A frame counter behind glass and a memo holder with the end of your film box\n• Mechanical shutter and wind-on sounds, with haptics\n• The volume buttons and Camera Control fire the shutter too\n\nTHE VINTAGE LOOK, DONE PROPERLY\n• Film grain sized to the frame, with halation and bloom around highlights\n• Light leaks, lens vignette and the seven-segment date stamp\n• 35 mm, square and half-frame diptychs\n• Lab-print, film-strip and instant-print borders\n• Time-machine date back: stamp any year from 1970 to 2099\n\nROLLS AND A DARKROOM\nShoot rolls of 24 or 36 exposures. When a roll is finished it rewinds into the darkroom, where your prints hang to dry. Save them to Photos at full resolution, never watermarked.\n\nMADE FIRST FOR IPHONE DUO\nFolded, it's a compact camera on the cover screen. Unfolded, the viewfinder and the controls sit on facing pages. Stand it up half-open and it becomes a tabletop camera with a self-timer, while the cover screen shows your subject a selfie mirror. On any other iPhone with iOS 26 it's a compact camera in your hand.\n\nPRIVATE BY DESIGN\nYour photos stay on your iPhone. No account, no ads, no tracking. NB Classic only asks to add photos to your library, never to read it.\n\nCLASSIC CLUB\nThe camera, three film stocks and the Classic Black body are free, and every paid film comes with 3 free trial shots. Buy film packs and camera bodies one at a time, or join Classic Club for every film and body, plus half-frame, light-leak control, the time-machine date, 36-exposure rolls, film-strip and instant borders, and new films as they're released.\n• Classic Club Yearly, with a 1-week free trial\n• Classic Club Monthly\n• Classic Club Lifetime: pay once, keep it forever\nSubscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. Payment is charged to your Apple Account when you confirm the purchase or, with a free trial, when the trial ends. Manage or cancel any time in your App Store account settings.\n\nFilm names and box art are original to NB Classic and do not represent real products.\n\nTerms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPrivacy Policy: https://nbclassic.hiimobapps.cn/privacy.html",
+  "marketingUrl": "https://nbclassic.hiimobapps.cn/",
+  "supportUrl": "https://nbclassic.hiimobapps.cn/support.html",
+  "privacyPolicyUrl": "https://nbclassic.hiimobapps.cn/privacy.html",
+  "nameCandidates": [
+    {
+      "name": "NB Classic: Retro Film Camera",
+      "subtitle": "Vintage 35mm & Analog Filters",
+      "rationale": "Chosen by the user on 2026-12-20: keeps the NB brand, adds the category's core terms (retro, film camera) and covers vintage/35mm/analog/filters in the subtitle."
+    },
+    {
+      "name": "Retro Film Camera - NB Classic",
+      "subtitle": "Vintage 35mm & Analog Filters",
+      "rationale": "Keywords visible first in search results; weaker brand recall. Not chosen."
+    },
+    {
+      "name": "NB Classic: Vintage Film Cam",
+      "subtitle": "Retro 35mm Camera & Filters",
+      "rationale": "Leads with 'vintage' instead of 'retro'; 'cam' is shorter but less searched than 'camera'."
+    }
+  ],
+  "keywordResearch": [
+    {
+      "term": "retro film camera",
+      "country": "US",
+      "source": "Public App Store search, US storefront (asc apps public search), 2026-12-20: top results for 'retro film camera' are named '<Brand> - Retro/Vintage Film Camera' (Scatto, RetroCam, OldRoll, Hay Cam, Kamon...). No search-volume tool was used; popularity and difficulty unknown.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "disposable camera",
+      "country": "US",
+      "source": "Hypothesis: the date stamp, flash and grain match the disposable-camera look users search for; competitors (VHS, Huji) target it. Unmeasured.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "half frame",
+      "country": "US",
+      "source": "Hypothesis: half-frame cameras are a current film trend; the app has a real half-frame diptych mode. Unmeasured.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    }
+  ]
+}

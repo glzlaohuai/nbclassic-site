@@ -1,0 +1,209 @@
+{
+  "stocks": [
+    {
+      "id": "sunny200",
+      "name": "Sunny 200",
+      "iso": 200,
+      "kind": "COLOR NEGATIVE",
+      "pack": "essentials",
+      "base": "#F2B233",
+      "accent": "#C8381F",
+      "ink": "#2A1A0E",
+      "pattern": "band",
+      "blurb": "Warm, golden everyday colour negative. Sunlight looks like a summer holiday.",
+      "border": "none"
+    },
+    {
+      "id": "daily400",
+      "name": "Daily 400",
+      "iso": 400,
+      "kind": "COLOR NEGATIVE",
+      "pack": "essentials",
+      "base": "#2F7D5B",
+      "accent": "#F4E9D2",
+      "ink": "#F7F1E3",
+      "pattern": "stripes",
+      "blurb": "Neutral, slightly cool street stock with teal greens and soft, lifted blacks.",
+      "border": "none"
+    },
+    {
+      "id": "mono400",
+      "name": "Mono 400",
+      "iso": 400,
+      "kind": "BLACK & WHITE",
+      "pack": "essentials",
+      "base": "#EDE6D6",
+      "accent": "#1C1C1C",
+      "ink": "#161616",
+      "pattern": "split",
+      "blurb": "The classic black & white: crisp mid-tones and honest, punchy grain.",
+      "border": "none"
+    },
+    {
+      "id": "cine800t",
+      "name": "Cine 800T",
+      "iso": 800,
+      "kind": "MOTION PICTURE",
+      "pack": "cinema",
+      "base": "#1D2333",
+      "accent": "#E2483A",
+      "ink": "#F1E7D3",
+      "pattern": "stripes",
+      "blurb": "Tungsten motion-picture stock. Cool night tones, glowing red halation around lights.",
+      "border": "none"
+    },
+    {
+      "id": "noir3200",
+      "name": "Noir 3200",
+      "iso": 3200,
+      "kind": "BLACK & WHITE",
+      "pack": "cinema",
+      "base": "#121212",
+      "accent": "#D9D2C3",
+      "ink": "#E9E2D2",
+      "pattern": "sunburst",
+      "blurb": "Pushed three stops. Inky blacks, chalky whites and grain you can feel.",
+      "border": "none"
+    },
+    {
+      "id": "faded98",
+      "name": "Faded '98",
+      "iso": 200,
+      "kind": "COLOR NEGATIVE",
+      "pack": "nostalgia",
+      "base": "#E4C9A6",
+      "accent": "#B0476A",
+      "ink": "#3B2430",
+      "pattern": "band",
+      "blurb": "Found in a drawer, expired years ago. Magenta casts, washed blacks, happy accidents.",
+      "border": "none"
+    },
+    {
+      "id": "sepia1920",
+      "name": "Sepia 1920",
+      "iso": 50,
+      "kind": "BLACK & WHITE",
+      "pack": "nostalgia",
+      "base": "#6B4A2E",
+      "accent": "#E7D3A8",
+      "ink": "#F0E2C2",
+      "pattern": "plain",
+      "blurb": "Antique sepia-toned silver print with a heavy, soft vignette.",
+      "border": "print"
+    },
+    {
+      "id": "cross200",
+      "name": "Cross 200",
+      "iso": 200,
+      "kind": "COLOR REVERSAL",
+      "pack": "nostalgia",
+      "base": "#2E5FB8",
+      "accent": "#F0D33C",
+      "ink": "#FFF7DE",
+      "pattern": "split",
+      "blurb": "Slide film developed in the wrong chemistry: acid yellows, electric blues.",
+      "border": "none"
+    },
+    {
+      "id": "velvet160",
+      "name": "Velvet 160",
+      "iso": 160,
+      "kind": "COLOR NEGATIVE",
+      "pack": "studio",
+      "base": "#EADBD0",
+      "accent": "#8C6A8E",
+      "ink": "#3A2C3B",
+      "pattern": "stripes",
+      "blurb": "Professional portrait stock. Gentle contrast and skin that glows.",
+      "border": "none"
+    },
+    {
+      "id": "azure64",
+      "name": "Azure 64",
+      "iso": 64,
+      "kind": "COLOR REVERSAL",
+      "pack": "studio",
+      "base": "#0E3E7A",
+      "accent": "#E9B44C",
+      "ink": "#F4ECDA",
+      "pattern": "band",
+      "blurb": "Fine-grained colour slide. Deep skies, rich reds, unforgiving and gorgeous.",
+      "border": "none"
+    },
+    {
+      "id": "matcha400",
+      "name": "Matcha 400",
+      "iso": 400,
+      "kind": "COLOR NEGATIVE",
+      "pack": "studio",
+      "base": "#C9DDB8",
+      "accent": "#5C8A4F",
+      "ink": "#2B3A26",
+      "pattern": "sunburst",
+      "blurb": "Bright, airy and over-exposed on purpose. Mint greens and soft summer light.",
+      "border": "none"
+    },
+    {
+      "id": "instantColor",
+      "name": "Instant Color",
+      "iso": 640,
+      "kind": "INSTANT FILM",
+      "pack": "instant",
+      "base": "#F5F1E8",
+      "accent": "#2B2B2B",
+      "ink": "#232323",
+      "pattern": "stripes",
+      "blurb": "Creamy instant colour with cyan shadows. Comes with the white print border.",
+      "border": "instant"
+    },
+    {
+      "id": "instantMono",
+      "name": "Instant Mono",
+      "iso": 640,
+      "kind": "INSTANT FILM",
+      "pack": "instant",
+      "base": "#2A2A2A",
+      "accent": "#F2EEE6",
+      "ink": "#F2EEE6",
+      "pattern": "stripes",
+      "blurb": "Silvery instant black & white with a warm paper tone.",
+      "border": "instant"
+    }
+  ],
+  "packs": [
+    {
+      "id": "essentials",
+      "title": "Essentials",
+      "blurb": "Three everyday stocks to get you started."
+    },
+    {
+      "id": "cinema",
+      "title": "Cinema Pack",
+      "blurb": "Tungsten movie stock with red halation, plus a gritty pushed monochrome."
+    },
+    {
+      "id": "nostalgia",
+      "title": "Nostalgia Pack",
+      "blurb": "Expired colour, antique sepia and cross-processed slide."
+    },
+    {
+      "id": "studio",
+      "title": "Studio Pack",
+      "blurb": "Soft portrait pastel, deep-blue slide and airy Japanese summer."
+    },
+    {
+      "id": "instant",
+      "title": "Instant Pack",
+      "blurb": "Creamy instant colour and mono with a classic white print border."
+    }
+  ],
+  "clubFeatures": [
+    "Every film stock, plus new drops",
+    "All camera bodies",
+    "Half-frame diptych mode",
+    "Light leaks control",
+    "Time-machine date back",
+    "36-exposure rolls",
+    "Film-strip & instant borders"
+  ]
+}

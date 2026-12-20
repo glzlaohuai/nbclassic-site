@@ -1,0 +1,85 @@
+{
+  "meta": {"lang": "it", "locale": "it_IT", "label": "Italiano"},
+  "skip": "Vai al contenuto",
+  "language_label": "Lingua",
+  "nav": {"films": "Pellicole", "camera": "La fotocamera", "duo": "iPhone Duo", "club": "Classic Club", "support": "Supporto", "privacy": "Privacy"},
+  "hero": {
+    "cta": "Scarica su App Store",
+    "note": "Download gratuito · 3 pellicole incluse · Niente filigrana, niente pubblicità",
+    "shot_alt": "NB Classic su iPhone: il dorso di una fotocamera in similpelle nera con calotta cromata, il mirino che inquadra una spiaggia, le ghiere, una scatola di pellicola nel portamemo e il pulsante di scatto"
+  },
+  "strip_label": "Ogni pellicola, sviluppata dall’app",
+  "films": {
+    "free": "Gratis",
+    "trial": "3 scatti gratis",
+    "print_alt": "Stampa di esempio su {name}"
+  },
+  "camera": {
+    "shot_alt": "I comandi della fotocamera: ghiere di focale ed esposizione, selettori di flash e formato, il contapose e il pulsante di scatto",
+    "print_caption": "Una stampa alla massima risoluzione su Cine 800T, data impressa compresa"
+  },
+  "darkroom": {
+    "shot_alt": "La camera oscura: rullini di stampe sviluppate",
+    "rolls": "Rullini"
+  },
+  "duo": {
+    "cover": "Chiuso",
+    "book": "Libro",
+    "tabletop": "Modalità tavolo",
+    "mirror": "Specchio esterno",
+    "cover_alt": "NB Classic come fotocamera compatta sullo schermo esterno di iPhone Duo",
+    "book_alt": "Aperto: il mirino sulla pagina sinistra, i comandi su quella destra",
+    "tabletop_alt": "Modalità tavolo: il mirino sulla metà sollevata e, appoggiata sul tavolo, la calotta con le ghiere e un indicatore dell’angolo della cerniera",
+    "mirror_alt": "Lo schermo esterno mostra al soggetto uno specchio rotondo per i selfie e la spia dell’autoscatto"
+  },
+  "club": {
+    "card_alt": "Tessera del Classic Club",
+    "plans_title": "Piani",
+    "cta": "Unisciti dall’app"
+  },
+  "foot": {
+    "rights": "© 2026 hiimobapps. Un progetto di una sola persona.",
+    "contact": "Contatti",
+    "apple": "Apple, iPhone e App Store sono marchi di Apple Inc."
+  },
+  "notfound": {
+    "title": "Questo scatto non è venuto",
+    "text": "La pagina che cercavi non è qui.",
+    "back": "Torna alla fotocamera"
+  },
+  "privacy": {
+    "title": "Informativa sulla privacy",
+    "description": "NB Classic non raccoglie dati personali. Le foto vengono sviluppate e conservate sul tuo iPhone.",
+    "updated": "Ultimo aggiornamento: {date}",
+    "intro": "NB Classic è una fotocamera. Scatta le tue foto, le sviluppa sul tuo iPhone e le conserva lì. Non raccoglie, non memorizza e non condivide alcun dato personale. Non ci sono account, pubblicità né strumenti di analisi.",
+    "sections": [
+      {"title": "Fotocamera", "text": ["NB Classic usa la fotocamera solo mentre l’app è aperta, per mostrare il mirino e scattare foto. Ogni fotogramma viene elaborato sul tuo iPhone; nessuna immagine ne esce mai."]},
+      {"title": "Le tue foto", "text": ["I rullini sviluppati vengono salvati all’interno dell’app, nella camera oscura. Quando l’opzione “Salva le stampe in Foto” è attiva, le stampe finite vengono aggiunte anche alla tua libreria foto.", "NB Classic chiede solo il permesso di aggiungere foto. Non può vedere né leggere la tua libreria. Come gli altri dati dell’app, la camera oscura è inclusa nei backup del tuo iPhone, e se elimini l’app viene eliminata anch’essa."]},
+      {"title": "Acquisti", "text": ["Gli acquisti e gli abbonamenti sono gestiti da Apple tramite l’App Store. Sul tuo iPhone l’app riceve solo una registrazione di ciò che hai acquistato, per poterlo sbloccare. Non vediamo mai il tuo nome, i tuoi dati di pagamento o il tuo Account Apple."]},
+      {"title": "Nessun tracciamento", "text": ["L’app non contiene codice di analisi, pubblicità o tracciamento e non ha un proprio server. Funziona offline; l’unico traffico di rete avviene tra il tuo iPhone e Apple quando i prodotti vengono caricati, acquistati o ripristinati."]},
+      {"title": "Impostazioni", "text": ["Le tue preferenze, come la pellicola caricata, il corpo macchina e lo stile del dorso datario, e il numero di scatti di prova già usati sono salvati solo sul tuo iPhone."]},
+      {"title": "Bambini", "text": ["NB Classic non raccoglie informazioni da nessuno, bambini compresi."]},
+      {"title": "Questo sito", "text": ["Questo sito è un insieme di pagine statiche ospitate su GitHub Pages. Non usa cookie, strumenti di analisi né risorse di terze parti. GitHub può trattare dati tecnici come gli indirizzi IP per fornire e proteggere il sito; consulta il “GitHub Privacy Statement”."]},
+      {"title": "Modifiche", "text": ["Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagina con una nuova data."]}
+    ],
+    "contact": "Domande sulla privacy? Scrivi a"
+  },
+  "support": {
+    "title": "Supporto",
+    "description": "Aiuto per NB Classic: caricare un rullino, scatti di prova, camera oscura, acquisti e iPhone Duo.",
+    "intro": "Le risposte alle domande più frequenti. Se la tua non c’è, scrivici: leggiamo ogni messaggio.",
+    "faq": [
+      {"q": "Come carico una pellicola e scatto?", "a": "Tocca il portamemo sul dorso della fotocamera per aprire il Frigo delle pellicole, scegli una pellicola e tocca “Carica questa pellicola”. Trascina la leva di avanzamento col pollice per far avanzare la pellicola, poi premi il pulsante di scatto. Fai avanzare di nuovo prima dello scatto successivo, oppure disattiva “Avanzamento manuale” nelle Impostazioni."},
+      {"q": "Come funzionano gli scatti di prova gratuiti?", "a": "Ogni pellicola a pagamento si può provare per 3 scatti. Gli scatti di prova si sviluppano e si salvano come tutti gli altri, senza filigrana. Poi puoi acquistare la pellicola nel suo pacchetto, oppure avere tutte le pellicole con il Classic Club."},
+      {"q": "Dove finiscono le mie foto?", "a": "Ogni scatto si sviluppa nella camera oscura: tocca la stampa sul dorso della fotocamera. Con “Salva le stampe in Foto” attivo, come da impostazione predefinita, le stampe vengono aggiunte anche alla tua libreria foto. Finito il rullino, si riavvolge e va in camera oscura."},
+      {"q": "Come ripristino gli acquisti su un nuovo iPhone?", "a": "In NB Classic apri le Impostazioni e tocca “Ripristina acquisti”, oppure usa “Ripristina acquisti” in fondo alla schermata del Classic Club. Usa lo stesso Account Apple con cui hai acquistato."},
+      {"q": "Come disdico il Classic Club?", "a": "Gli abbonamenti sono gestiti da Apple: apri l’app Impostazioni sul tuo iPhone, tocca il tuo nome, poi Abbonamenti, poi NB Classic. Disdici almeno 24 ore prima della data di rinnovo per evitare il prossimo addebito; l’iscrizione resta attiva fino alla fine del periodo già pagato."},
+      {"q": "Perché sento ancora il suono di scatto del sistema?", "a": "Dove la legge impone un suono di scatto udibile, come in Giappone e in Corea, iOS riproduce sempre il proprio suono della fotocamera. Altrove NB Classic lo disattiva e riproduce al suo posto quello del proprio otturatore meccanico. “Suoni meccanici” nelle Impostazioni disattiva i suoni propri della fotocamera."},
+      {"q": "Cosa fa NB Classic su iPhone Duo?", "a": "Da chiuso è una compatta sullo schermo esterno. Da aperto, mirino e comandi stanno su pagine a fronte. Mezzo aperto e in piedi diventa una fotocamera da tavolo con autoscatto di 2 secondi, mentre lo schermo esterno mostra uno specchio al soggetto. Questi layout richiedono iOS 27.1 o versioni successive; con “Anteprima Lab pieghevole” nelle Impostazioni puoi vederli su qualsiasi iPhone."},
+      {"q": "La fotocamera non si avvia.", "a": "Controlla che NB Classic sia autorizzata a usare la fotocamera in Impostazioni › Privacy e sicurezza › Fotocamera, e chiudi le altre app che potrebbero usarla."},
+      {"q": "Quali iPhone sono supportati?", "a": "Qualsiasi iPhone con iOS 26 o versioni successive. I layout per iPhone Duo richiedono iOS 27.1 o versioni successive."}
+    ],
+    "contact_title": "Contatti",
+    "contact": "Scrivi a {email}. Se qualcosa non funziona, indica il modello del tuo iPhone e la versione di iOS."
+  }
+}

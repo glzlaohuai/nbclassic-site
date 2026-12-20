@@ -1,0 +1,131 @@
+{
+  "territories": [
+    "CH",
+    "FR",
+    "BE",
+    "LU",
+    "SN",
+    "CI",
+    "CM",
+    "MG",
+    "ML",
+    "BF",
+    "BJ",
+    "NE",
+    "TD",
+    "CG",
+    "GA",
+    "MU",
+    "MA",
+    "TN",
+    "DZ",
+    "CA"
+  ],
+  "name": "NB Classic : Argentique Rétro",
+  "subtitle": "Appareil photo vintage & grain",
+  "keywords": "jetable,pellicule,filtre,caméra,instantané,demi-format,date,film,35mm,effet,ancien,analogique,cam",
+  "promotionalText": "Armez, déclenchez, armez. Un télémètre des années 70 dans la poche : 13 pellicules originales, grain, fuites de lumière et date orange. Sans filigrane, sans pub.",
+  "description": "NB Classic est un appareil photo argentique rétro pour iPhone, avec l’allure et la prise en main d’un télémètre des années 1970. Chargez une pellicule, armez du pouce, déclenchez et regardez le compteur de vues avancer. Chaque photo se développe avec un vrai caractère argentique : couleurs, grain, halo et la date orange incrustée.\n\n13 PELLICULES ORIGINALES\n• Trois pellicules offertes pour commencer : couleur chaude du quotidien, couleur froide de rue et noir et blanc classique\n• Cine 800T : pellicule cinéma tungstène, avec un halo rouge autour des lumières\n• Faded '98 : une pellicule périmée retrouvée dans un tiroir, dominantes magenta comprises\n• Instant Color et Instant Mono, avec la bordure blanche des instantanés\n• Et aussi portrait, diapo, été, traitement croisé, sépia et noir et blanc poussé\nCe que vous voyez dans le viseur, c’est exactement ce qui sera développé.\n\nUN APPAREIL QUI SE RESSENT\n• Un levier d’armement sous le pouce, des molettes crantées et un déclencheur chromé\n• Un compteur de vues sous verre et un porte-mémo avec le rabat de votre boîte de pellicule\n• Sons mécaniques d’obturateur et d’armement, avec retour haptique\n• Les boutons de volume et la Commande de l’appareil photo déclenchent aussi\n\nLE LOOK VINTAGE, DANS LES RÈGLES DE L’ART\n• Un grain proportionné à l’image, avec halo et diffusion autour des hautes lumières\n• Fuites de lumière, vignetage de l’objectif et date à sept segments\n• 35 mm, carré et diptyques en demi-format\n• Bordures tirage labo, bande film et instantané\n• Dos dateur à remonter le temps : n’importe quelle année de 1970 à 2099\n\nPELLICULES ET CHAMBRE NOIRE\nPhotographiez sur des pellicules de 24 ou 36 poses. Une fois terminée, la pellicule se rembobine vers la chambre noire, où vos tirages sèchent, suspendus. Enregistrez-les dans Photos en pleine résolution, jamais filigranés.\n\nPENSÉ D’ABORD POUR L’IPHONE DUO\nPlié, NB Classic est un compact sur l’écran externe. Déplié, il présente le viseur et les commandes sur deux pages face à face. Posé à demi ouvert, il devient un appareil sur table avec retardateur, tandis que l’écran externe sert de miroir selfie à votre sujet. Sur tout autre iPhone sous iOS 26, c’est un compact qui tient dans la main.\n\nCONFIDENTIEL PAR NATURE\nVos photos restent sur votre iPhone. Pas de compte, pas de pub, pas de pistage. NB Classic demande seulement à ajouter des photos à votre photothèque, jamais à la lire.\n\nCLASSIC CLUB\nL’appareil, trois pellicules et le boîtier Noir classique sont gratuits, et chaque pellicule payante offre 3 photos d’essai gratuites. Achetez les packs de pellicules et les boîtiers à l’unité, ou rejoignez le Classic Club pour toutes les pellicules et tous les boîtiers, plus le demi-format, le réglage des fuites de lumière, la date à remonter le temps, les pellicules de 36 poses, les bordures bande film et instantané, et les nouvelles pellicules dès leur sortie.\n• Classic Club Annuel, avec 1 semaine d’essai gratuit\n• Classic Club Mensuel\n• Classic Club à vie : un seul paiement, pour toujours\nLes abonnements se renouvellent automatiquement, sauf résiliation au moins 24 heures avant la fin de la période en cours. Le paiement est débité de votre compte Apple à la confirmation de l’achat ou, en cas d’essai gratuit, à la fin de l’essai. Vous pouvez gérer ou résilier votre abonnement à tout moment dans les réglages de votre compte App Store.\n\nLes noms des pellicules et le design des boîtes sont propres à NB Classic et ne représentent aucun produit réel.\n\nConditions d’utilisation : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolitique de confidentialité : https://nbclassic.hiimobapps.cn/fr/privacy.html",
+  "marketingUrl": "https://nbclassic.hiimobapps.cn/fr/",
+  "supportUrl": "https://nbclassic.hiimobapps.cn/fr/support.html",
+  "privacyPolicyUrl": "https://nbclassic.hiimobapps.cn/fr/privacy.html",
+  "nameCandidates": [
+    {
+      "name": "NB Classic : Argentique Rétro",
+      "subtitle": "Appareil photo vintage & grain",
+      "rationale": "Name approved by the user (2026-12-20). 'Appareil photo' is the head noun of French local names (VNTG : Appareil Photo Vintage, Darkr - appareil photo retro, KUNI Cam: Appareil argentique); with the name it forms 'appareil photo argentique/rétro/vintage' and 'photo argentique'. 'grain' is a real, searched effect."
+    },
+    {
+      "name": "NB Classic : Argentique Rétro",
+      "subtitle": "Appareil photo jetable vintage",
+      "rationale": "Targets 'appareil photo jetable', but those results are event photo-sharing apps (Reveal, Cliché, Posy): intent mismatch, so 'jetable' stays in keywords."
+    },
+    {
+      "name": "NB Classic : Appareil Rétro",
+      "subtitle": "Photo argentique vintage",
+      "rationale": "Puts 'appareil' in the name, but drops 'argentique' from the most visible field; not the approved name."
+    }
+  ],
+  "keywordResearch": [
+    {
+      "term": "argentique",
+      "country": "FR",
+      "source": "Public App Store search (asc apps public search, FR storefront), 2026-12-20: Dazz Cam, 1998 Cam, Huji Cam, Prequel, Kamon, RNI Films, VNTG : Appareil Photo Vintage. Placement: approved name. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "appareil photo rétro",
+      "country": "FR",
+      "source": "Public App Store search (asc apps public search, FR storefront), 2026-12-20: 1998 Cam, Dazz, Kamon, Darkr - appareil photo retro, RetroCam, VNTG, several small 'Appareil Photo Rétro' apps. Placement: rétro (name) + appareil photo (subtitle). No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "appareil photo vintage",
+      "country": "FR",
+      "source": "Public App Store search (asc apps public search, FR storefront), 2026-12-20: OldRoll, Dazz, Huji, 1998 Cam, Kamon, VNTG : Appareil Photo Vintage (strongest local name). Placement: subtitle. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "appareil argentique / caméra argentique",
+      "country": "FR",
+      "source": "Public App Store search (asc apps public search, FR storefront), 2026-12-20: many small apps named '…: Appareil argentique' (KUNI Cam, IIWII, Phold, FRAME 37) or '…: Caméra Argentique' (SnapBlend, FilmCam 36). Placement: covered by name + subtitle; 'caméra' in keywords. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "appareil photo jetable / jetable",
+      "country": "FR",
+      "source": "Public App Store search (asc apps public search, FR storefront), 2026-12-20: event photo-sharing apps (Reveal, Cliché, Posy, Tadaaa) plus Temp Mail apps for 'jetable' alone: mixed intent. Placement: keywords. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "pellicule",
+      "country": "FR",
+      "source": "Public App Store search (asc apps public search, FR storefront), 2026-12-20: film apps mixed with photo-cleaner apps (iOS calls the camera roll 'Pellicule'). Placement: keywords. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "filtre vintage / filtre photo",
+      "country": "FR",
+      "source": "Public App Store search (asc apps public search, FR storefront), 2026-12-20: 1998 Cam, Tezza, Dazz, Prequel, Esti: Filtre de photos vintage, RetroCam: filtre photo & effet. Placement: keywords ('filtre', 'effet'). No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "grain",
+      "country": "FR",
+      "source": "Public App Store search (asc apps public search, FR storefront), 2026-12-20: editors (RNI Films, VSCO, Prequel, Tezza) and 1998 Cam. Real feature. Placement: subtitle. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "appareil photo instantané",
+      "country": "FR",
+      "source": "Public App Store search (asc apps public search, FR storefront), 2026-12-20: small apps (Appareil Photo Instantané, Eight Shot); 'instantané' alone returns messaging apps. The app has an Instant pack. Placement: keywords (hypothesis). No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "demi-format / 35mm",
+      "country": "FR",
+      "source": "Public App Store search (asc apps public search, FR storefront), 2026-12-20: 'demi-format': almost no apps (HalfFilm); '35mm': Dazz, 1998 Cam, LUZMO, OldRoll. Both real features. Placement: keywords. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    }
+  ]
+}

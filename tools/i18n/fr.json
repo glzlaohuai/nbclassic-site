@@ -1,0 +1,85 @@
+{
+  "meta": {"lang": "fr", "locale": "fr_FR", "label": "Français"},
+  "skip": "Aller au contenu",
+  "language_label": "Langue",
+  "nav": {"films": "Pellicules", "camera": "L’appareil", "duo": "iPhone Duo", "club": "Classic Club", "support": "Assistance", "privacy": "Confidentialité"},
+  "hero": {
+    "cta": "Télécharger dans l’App Store",
+    "note": "Téléchargement gratuit · 3 pellicules incluses · Sans filigrane, sans pub",
+    "shot_alt": "NB Classic sur iPhone : le dos d’un appareil gainé de noir avec un capot chromé, le viseur cadrant une plage, des molettes, une boîte de pellicule dans le porte-mémo et le déclencheur"
+  },
+  "strip_label": "Chaque pellicule, développée par l’app",
+  "films": {
+    "free": "Gratuit",
+    "trial": "3 photos gratuites",
+    "print_alt": "Tirage d’exemple sur {name}"
+  },
+  "camera": {
+    "shot_alt": "Les commandes de l’appareil : molettes de focale et d’exposition, curseurs du flash et du format, compteur de vues et déclencheur",
+    "print_caption": "Un tirage en pleine résolution sur Cine 800T, date incrustée comprise"
+  },
+  "darkroom": {
+    "shot_alt": "La chambre noire : des pellicules de tirages développés",
+    "rolls": "Pellicules"
+  },
+  "duo": {
+    "cover": "Plié",
+    "book": "Livre",
+    "tabletop": "Mode table",
+    "mirror": "Miroir externe",
+    "cover_alt": "NB Classic en appareil compact sur l’écran externe de l’iPhone Duo",
+    "book_alt": "Déplié : le viseur sur la page de gauche, les commandes sur celle de droite",
+    "tabletop_alt": "Mode table : le viseur sur la moitié relevée et, posé sur la table, le capot avec ses molettes et une jauge d’angle de charnière",
+    "mirror_alt": "L’écran externe montre au sujet un miroir selfie rond et le voyant du retardateur"
+  },
+  "club": {
+    "card_alt": "Carte de membre du Classic Club",
+    "plans_title": "Formules",
+    "cta": "Rejoindre depuis l’app"
+  },
+  "foot": {
+    "rights": "© 2026 hiimobapps. Développé par une seule personne.",
+    "contact": "Contact ",
+    "apple": "Apple, iPhone et App Store sont des marques d’Apple Inc."
+  },
+  "notfound": {
+    "title": "Cette photo n’a rien donné",
+    "text": "La page que vous cherchez n’est pas ici.",
+    "back": "Retour à l’appareil"
+  },
+  "privacy": {
+    "title": "Politique de confidentialité",
+    "description": "NB Classic ne collecte aucune donnée personnelle. Les photos sont développées et conservées sur votre iPhone.",
+    "updated": "Dernière mise à jour : {date}",
+    "intro": "NB Classic est un appareil photo. Il prend vos photos, les développe sur votre iPhone et les y conserve. Il ne collecte, ne stocke et ne partage aucune donnée personnelle. Il n’y a ni compte, ni publicité, ni outil d’analyse.",
+    "sections": [
+      {"title": "Appareil photo", "text": ["NB Classic utilise l’appareil photo uniquement lorsque l’app est ouverte, pour afficher le viseur et prendre des photos. Chaque image est traitée sur votre iPhone ; aucune image n’en sort jamais."]},
+      {"title": "Vos photos", "text": ["Les pellicules développées sont stockées dans l’app, dans la chambre noire. Lorsque l’option « Enregistrer dans Photos » est activée, les tirages terminés sont aussi ajoutés à votre photothèque.", "NB Classic demande uniquement l’autorisation d’ajouter des photos. Il ne peut ni voir ni lire votre photothèque. Comme les autres données de l’app, la chambre noire est incluse dans les sauvegardes de votre iPhone, et supprimer l’app la supprime aussi."]},
+      {"title": "Achats", "text": ["Les achats et les abonnements sont gérés par Apple via l’App Store. L’app reçoit seulement, sur votre iPhone, la trace de ce que vous avez acheté afin de pouvoir le débloquer. Nous ne voyons jamais votre nom, vos informations de paiement ni votre compte Apple."]},
+      {"title": "Aucun pistage", "text": ["L’app ne contient aucun code d’analyse, de publicité ou de pistage et ne dispose d’aucun serveur propre. Elle fonctionne hors ligne ; le seul trafic réseau a lieu entre votre iPhone et Apple, lorsque des produits sont chargés, achetés ou restaurés."]},
+      {"title": "Réglages", "text": ["Vos préférences, comme la pellicule chargée, le boîtier et le style du dos dateur, ainsi que le nombre de photos d’essai utilisées, sont stockés uniquement sur votre iPhone."]},
+      {"title": "Enfants", "text": ["NB Classic ne collecte d’informations auprès de personne, y compris auprès des enfants."]},
+      {"title": "Ce site web", "text": ["Ce site est un ensemble de pages statiques hébergées sur GitHub Pages. Il n’utilise ni cookies, ni outils d’analyse, ni ressources tierces. GitHub peut traiter des données techniques, comme les adresses IP, pour diffuser et protéger le site ; voir le « GitHub Privacy Statement »."]},
+      {"title": "Modifications", "text": ["Si cette politique change, la nouvelle version sera publiée sur cette page avec une nouvelle date."]}
+    ],
+    "contact": "Des questions sur la confidentialité ? Écrivez à"
+  },
+  "support": {
+    "title": "Assistance",
+    "description": "Aide pour NB Classic : charger une pellicule, photos d’essai, chambre noire, achats et iPhone Duo.",
+    "intro": "Les réponses aux questions les plus fréquentes. Si la vôtre n’y figure pas, écrivez-nous : chaque message est lu.",
+    "faq": [
+      {"q": "Comment charger une pellicule et prendre des photos ?", "a": "Touchez le porte-mémo au dos de l’appareil pour ouvrir le Frigo à pellicules, choisissez une pellicule et touchez « Charger cette pellicule ». Faites glisser le levier d’armement avec le pouce pour armer, puis appuyez sur le déclencheur. Réarmez avant la photo suivante, ou désactivez « Armement manuel » dans les Réglages de l’app."},
+      {"q": "Comment fonctionnent les photos d’essai gratuites ?", "a": "Chaque pellicule payante peut être essayée sur 3 photos. Les photos d’essai se développent et s’enregistrent comme les autres, sans filigrane. Ensuite, vous pouvez acheter la pellicule avec son pack, ou obtenir toutes les pellicules avec le Classic Club."},
+      {"q": "Où vont mes photos ?", "a": "Chaque photo se développe dans la chambre noire : touchez le tirage au dos de l’appareil. Lorsque « Enregistrer dans Photos » est activé, ce qui est le réglage par défaut, les tirages sont aussi ajoutés à votre photothèque. Une fois terminée, la pellicule se rembobine vers la chambre noire."},
+      {"q": "Comment restaurer mes achats sur un nouvel iPhone ?", "a": "Dans NB Classic, ouvrez les Réglages et touchez « Restaurer les achats », ou utilisez « Restaurer les achats » en bas de l’écran du Classic Club. Utilisez le même compte Apple que pour l’achat."},
+      {"q": "Comment résilier le Classic Club ?", "a": "Les abonnements sont gérés par Apple : ouvrez l’app Réglages de votre iPhone, touchez votre nom, puis Abonnements, puis NB Classic. Résiliez au moins 24 heures avant la date de renouvellement pour éviter le prochain prélèvement ; l’adhésion reste active jusqu’à la fin de la période payée."},
+      {"q": "Pourquoi est-ce que j’entends encore le son de déclenchement du système ?", "a": "Là où la loi impose un déclenchement sonore, comme au Japon et en Corée, iOS joue toujours son propre son d’appareil photo. Ailleurs, NB Classic le coupe et fait entendre à la place son obturateur mécanique. L’option « Sons mécaniques » des Réglages désactive les sons propres à l’appareil."},
+      {"q": "Que fait NB Classic sur l’iPhone Duo ?", "a": "Plié, NB Classic est un compact sur l’écran externe. Déplié, il présente le viseur et les commandes sur deux pages face à face. Posé à demi ouvert, il devient un appareil sur table avec un retardateur de 2 secondes, tandis que l’écran externe offre un miroir à votre sujet. Ces dispositions nécessitent iOS 27.1 ou version ultérieure ; l’option « Aperçu Labo de pliage » des Réglages les prévisualise sur n’importe quel iPhone."},
+      {"q": "L’appareil photo ne démarre pas.", "a": "Vérifiez que NB Classic est autorisé à utiliser l’appareil photo dans Réglages › Confidentialité et sécurité › Appareil photo, et fermez les autres apps qui pourraient l’utiliser."},
+      {"q": "Quels iPhone sont pris en charge ?", "a": "Tout iPhone sous iOS 26 ou version ultérieure. Les dispositions pour l’iPhone Duo nécessitent iOS 27.1 ou version ultérieure."}
+    ],
+    "contact_title": "Contact",
+    "contact": "Écrivez à {email}. Si quelque chose ne fonctionne pas, indiquez le modèle de votre iPhone et la version d’iOS."
+  }
+}

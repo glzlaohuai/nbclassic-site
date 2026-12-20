@@ -1,0 +1,123 @@
+{
+  "territories": [
+    "CH",
+    "DE",
+    "AT",
+    "LU"
+  ],
+  "name": "NB Classic: Retro Filmkamera",
+  "subtitle": "Analogkamera & Vintage Filter",
+  "keywords": "Kamera,analog,Einwegkamera,Körnung,Lichtlecks,Datumsstempel,Sofortbild,Halbformat,Film,Cam,35mm,alt",
+  "promotionalText": "Spannen, auslösen, spannen. Eine Messsucherkamera der 70er für die Tasche: 13 originale Filme, Korn, Lichtlecks, oranger Datumsstempel. Ohne Wasserzeichen und Werbung.",
+  "description": "NB Classic ist eine Retro-Filmkamera fürs iPhone, die aussieht und sich anfühlt wie eine Messsucherkamera aus den 1970ern. Leg einen Film ein, spann mit dem Daumen, lös aus und sieh zu, wie der Bildzähler weiterspringt. Jedes Bild wird mit echtem Filmcharakter entwickelt: Farbe, Korn, Lichthof und der orange Datumsstempel.\n\n13 ORIGINALE FILME\n• Drei Filme gratis zum Start: warme Alltagsfarben, kühle Street-Farben und klassisches Schwarzweiß\n• Cine 800T: Kunstlicht-Kinofilm mit rotem Lichthof um jede Lichtquelle\n• Faded '98: ein abgelaufener Film aus der Schublade, Magentastich inklusive\n• Instant Color und Instant Mono mit weißem Sofortbildrahmen\n• Dazu Filme für Porträt, Dia, Sommer, Crossentwicklung, Sepia und gepushtes Schwarzweiß\nWas du im Sucher siehst, wird genau so entwickelt.\n\nEINE KAMERA ZUM ANFASSEN\n• Ein Filmtransporthebel für den Daumen, gerändelte Räder und ein verchromter Auslöser\n• Ein Bildzähler hinter Glas und ein Memohalter mit der Lasche deiner Filmschachtel\n• Mechanische Verschluss- und Transportgeräusche, mit Haptik\n• Auch die Lautstärketasten und die Kamerasteuerung lösen aus\n\nDER VINTAGE-LOOK, RICHTIG GEMACHT\n• Filmkorn passend zur Bildgröße, mit Lichthof und Überstrahlung in den Lichtern\n• Lichtlecks, Objektiv-Vignette und der Siebensegment-Datumsstempel\n• Kleinbild (35 mm), Quadrat und Halbformat-Diptychen\n• Rahmen als Laborabzug, Filmstreifen oder Sofortbild\n• Datumsrückwand mit Zeitmaschine: jedes Jahr von 1970 bis 2099\n\nFILME UND EINE DUNKELKAMMER\nFotografiere Filme mit 24 oder 36 Aufnahmen. Ist ein Film voll, wird er in die Dunkelkammer zurückgespult, wo deine Abzüge zum Trocknen hängen. Sichere sie in voller Auflösung in Fotos – nie mit Wasserzeichen.\n\nZUERST FÜRS IPHONE DUO GEBAUT\nZugeklappt wird das iPhone Duo zur Kompaktkamera auf dem Außendisplay. Aufgeklappt liegen Sucher und Bedienelemente auf gegenüberliegenden Seiten. Halb geöffnet aufgestellt wird es zur Tischkamera mit Selbstauslöser, während das Außendisplay deinem Motiv einen Selfie-Spiegel zeigt. Auf jedem anderen iPhone mit iOS 26 ist NB Classic eine Kompaktkamera für die Hand.\n\nPRIVAT AUS PRINZIP\nDeine Fotos bleiben auf deinem iPhone. Kein Account, keine Werbung, kein Tracking. NB Classic bittet nur darum, Fotos zu deiner Mediathek hinzuzufügen – nie darum, sie zu lesen.\n\nCLASSIC CLUB\nDie Kamera, drei Filme und das Gehäuse Klassisch Schwarz sind gratis, und jeder kostenpflichtige Film kommt mit 3 kostenlosen Probebildern. Kaufe Filmpakete und Gehäuse einzeln oder tritt dem Classic Club bei: alle Filme und Gehäuse, dazu Halbformat, regelbare Lichtlecks, das Zeitmaschinen-Datum, Filme mit 36 Aufnahmen, Filmstreifen- und Sofortbildrahmen sowie neue Filme, sobald sie erscheinen.\n• Classic Club Jährlich, mit einwöchigem kostenlosem Probeabo\n• Classic Club Monatlich\n• Classic Club Lebenslang: einmal zahlen, für immer behalten\nAbonnements verlängern sich automatisch, sofern sie nicht mindestens 24 Stunden vor Ende des aktuellen Zeitraums gekündigt werden. Die Zahlung wird deinem Apple Account bei Bestätigung des Kaufs belastet – bei einem kostenlosen Probeabo, sobald es endet. Du kannst Abonnements jederzeit in den Einstellungen deines App Store-Accounts verwalten oder kündigen.\n\nFilmnamen und Schachteldesigns sind Originale von NB Classic und stellen keine echten Produkte dar.\n\nNutzungsbedingungen: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nDatenschutzerklärung: https://nbclassic.hiimobapps.cn/de/privacy.html",
+  "marketingUrl": "https://nbclassic.hiimobapps.cn/de/",
+  "supportUrl": "https://nbclassic.hiimobapps.cn/de/support.html",
+  "privacyPolicyUrl": "https://nbclassic.hiimobapps.cn/de/privacy.html",
+  "nameCandidates": [
+    {
+      "name": "NB Classic: Retro Filmkamera",
+      "subtitle": "Analogkamera & Vintage Filter",
+      "rationale": "Name approved by the user (2026-12-20). The subtitle adds the two other German query families seen in local app names (Analogkamera; Vintage + Filter) without repeating Retro/Filmkamera; 'Kamera' and 'analog' sit in keywords so 'Retro Kamera', 'Vintage Kamera' and 'Analog Kamera' can be formed across fields."
+    },
+    {
+      "name": "NB Classic: Analogkamera",
+      "subtitle": "Retro Kamera & Vintage Filter",
+      "rationale": "Leads with the compound many new German apps use, but 'Analogkamera' results are mostly small apps with few ratings (weaker demand signal than 'Retro Kamera'/'Filmkamera'); not the approved name."
+    },
+    {
+      "name": "NB Classic: Retro Filmkamera",
+      "subtitle": "Einwegkamera, Körnung & Datum",
+      "rationale": "Subtitle aimed at the disposable-camera look; 'Einwegkamera' results are dominated by event/guest photo-sharing apps (intent mismatch), so it stays in keywords instead."
+    }
+  ],
+  "keywordResearch": [
+    {
+      "term": "Retro Kamera",
+      "country": "DE",
+      "source": "Public App Store search (asc apps public search, DE storefront), 2026-12-20: 1998 Cam, Dazz - Filter Kamera App, OldRoll, Huji Cam, Esti: Retro Kamera Filter, Kamon - KI Vintage Kamera, ism: Retro Kamera & Vintage. Local names pair Retro/Vintage with 'Kamera'. Placement: Retro in name, Kamera in keywords. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "Filmkamera",
+      "country": "DE",
+      "source": "Public App Store search (asc apps public search, DE storefront), 2026-12-20: Filmkamera – Plivka, Dazz, Kamon, KUNI Cam: Analoge Filmkamera, FotoX - Vintage Filmkamera, RetroShot-Filmkamera. Placement: approved name. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "Analogkamera / Analog Kamera",
+      "country": "DE",
+      "source": "Public App Store search (asc apps public search, DE storefront), 2026-12-20: 'Analogkamera' returns mostly small apps named '<Brand>: Analogkamera' (IIWII, Analogue, Phold, Emulsion); 'Analog Kamera' returns Dazz, 1998 Cam, Retrica, NOMO, KUNI Cam. Placement: subtitle + 'analog' in keywords. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "Vintage Filter / Vintage Kamera",
+      "country": "DE",
+      "source": "Public App Store search (asc apps public search, DE storefront), 2026-12-20: Prequel, Dazz, 1998 Cam, Tezza, Esti, VSCO; VNTG: Vintage Kamera and Kada Cam - Vintage Kamera use the phrase. Placement: subtitle. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "Einwegkamera / Wegwerfkamera",
+      "country": "DE",
+      "source": "Public App Store search (asc apps public search, DE storefront), 2026-12-20: split between event photo-sharing apps (POV, Reveal, PlusOne, Everlens) and retro cameras (1998 Cam, Dazz, VNTG): mixed intent. Placement: keywords only. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "Körnung / Filmkorn",
+      "country": "DE",
+      "source": "Public App Store search (asc apps public search, DE storefront), 2026-12-20: mostly editors (VSCO, Tezza, Lightroom, RNI Films). Real feature (grain slider). Placement: keywords ('Körnung'). No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "Lichtlecks",
+      "country": "DE",
+      "source": "Public App Store search (asc apps public search, DE storefront), 2026-12-20: West - Film & Effekte, FILCA, KUNI Cam, LUCH Films; low competition. Placement: keywords. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "Datumsstempel",
+      "country": "DE",
+      "source": "Public App Store search (asc apps public search, DE storefront), 2026-12-20: small apps only (Datumsstempel: Datum auf Fotos, Dayzy - Retro-Datumsstempel). Placement: keywords. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "Sofortbildkamera",
+      "country": "DE",
+      "source": "Public App Store search (asc apps public search, DE storefront), 2026-12-20: many small apps named '…: Sofortbildkamera'. The app has an Instant pack with instant-print border. Placement: keywords ('Sofortbild'); compound not matched for budget reasons. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "Halbformat",
+      "country": "DE",
+      "source": "Public App Store search (asc apps public search, DE storefront), 2026-12-20: very few apps (HalfFilm Halbformat-Kamera). Real Club feature. Placement: keywords. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "Retro Cam / Film Cam / 35mm",
+      "country": "DE",
+      "source": "Public App Store search (asc apps public search, DE storefront), 2026-12-20: 'Cam' recurs in local names (Dazz, Huji Cam, RetroCam, Film Cam - Vintage-Kamera); '35mm' returns 1998 Cam, Dazz, EE35, LUZMO. Placement: keywords ('Cam', '35mm', 'Film'). No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    }
+  ]
+}

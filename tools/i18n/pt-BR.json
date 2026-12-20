@@ -1,0 +1,164 @@
+{
+  "meta": {
+    "lang": "pt-BR",
+    "locale": "pt_BR",
+    "label": "Português (Brasil)"
+  },
+  "skip": "Pular para o conteúdo",
+  "language_label": "Idioma",
+  "nav": {
+    "films": "Filmes",
+    "camera": "A câmera",
+    "duo": "iPhone Duo",
+    "club": "Classic Club",
+    "support": "Suporte",
+    "privacy": "Privacidade"
+  },
+  "hero": {
+    "cta": "Baixar na App Store",
+    "note": "Download grátis · 3 filmes incluídos · Sem marca d'água, sem anúncios",
+    "shot_alt": "NB Classic no iPhone: a traseira de uma câmera de couro sintético preto com topo cromado, o visor mostrando uma praia, seletores, uma caixa de filme no suporte e o disparador"
+  },
+  "strip_label": "Todos os filmes, revelados pelo app",
+  "films": {
+    "free": "Grátis",
+    "trial": "3 fotos grátis",
+    "print_alt": "Cópia de exemplo em {name}"
+  },
+  "camera": {
+    "shot_alt": "Os controles da câmera: seletores de lente e exposição, chaves de flash e formato, o contador de poses e o disparador",
+    "print_caption": "Uma cópia em resolução máxima no Cine 800T, com a data impressa"
+  },
+  "darkroom": {
+    "shot_alt": "A câmara escura: rolos de cópias reveladas",
+    "rolls": "Rolos"
+  },
+  "duo": {
+    "cover": "Fechado",
+    "book": "Livro",
+    "tabletop": "Mesa",
+    "mirror": "Espelho externo",
+    "cover_alt": "NB Classic na tela externa do iPhone Duo, como câmera compacta",
+    "book_alt": "Aberto: o visor na página da esquerda e os controles na da direita",
+    "tabletop_alt": "Modo mesa: o visor na metade erguida e, sobre a mesa, o topo da câmera com seletores e um indicador do ângulo da dobradiça",
+    "mirror_alt": "A tela externa mostra para quem está sendo fotografado um espelho redondo de selfie e a luz do timer"
+  },
+  "club": {
+    "card_alt": "Cartão de membro do Classic Club",
+    "plans_title": "Planos",
+    "cta": "Entre pelo app"
+  },
+  "foot": {
+    "rights": "© 2026 hiimobapps. Feito por um único desenvolvedor.",
+    "contact": "Contato",
+    "apple": "Apple, iPhone e App Store são marcas comerciais da Apple Inc."
+  },
+  "notfound": {
+    "title": "Esta foto não foi revelada",
+    "text": "A página que você procurava não está aqui.",
+    "back": "Voltar para a câmera"
+  },
+  "privacy": {
+    "title": "Política de Privacidade",
+    "description": "O NB Classic não coleta dados pessoais. As fotos são reveladas e guardadas no seu iPhone.",
+    "updated": "Última atualização: {date}",
+    "intro": "O NB Classic é uma câmera. Ele tira suas fotos, as revela no seu iPhone e as mantém lá. Ele não coleta, armazena nem compartilha nenhum dado pessoal. Não há conta, publicidade nem análises.",
+    "sections": [
+      {
+        "title": "Câmera",
+        "text": [
+          "O NB Classic usa a câmera somente enquanto o app está aberto, para mostrar o visor e tirar fotos. Cada foto é processada no seu iPhone; nenhuma imagem sai dele."
+        ]
+      },
+      {
+        "title": "Suas fotos",
+        "text": [
+          "Os rolos revelados ficam guardados dentro do app, na câmara escura. Quando “Salvar cópias no Fotos” está ativado, as cópias prontas também são adicionadas à sua fototeca.",
+          "O NB Classic só pede permissão para adicionar fotos. Ele não consegue ver nem ler sua fototeca. Como os outros dados do app, a câmara escura é incluída nos backups do seu iPhone, e apagar o app também a apaga."
+        ]
+      },
+      {
+        "title": "Compras",
+        "text": [
+          "Compras e assinaturas são processadas pela Apple por meio da App Store. O app só recebe, no seu iPhone, um registro do que você comprou para poder desbloqueá-lo. Nunca vemos seu nome, seus dados de pagamento nem sua Conta Apple."
+        ]
+      },
+      {
+        "title": "Sem rastreamento",
+        "text": [
+          "O app não contém código de análise, publicidade ou rastreamento e não tem servidor próprio. Ele funciona offline; o único tráfego de rede é entre o seu iPhone e a Apple quando produtos são carregados, comprados ou restaurados."
+        ]
+      },
+      {
+        "title": "Ajustes",
+        "text": [
+          "Suas preferências, como o filme carregado, o corpo da câmera e o estilo da data na foto, e o número de fotos de teste que você já usou ficam guardados apenas no seu iPhone."
+        ]
+      },
+      {
+        "title": "Crianças",
+        "text": [
+          "O NB Classic não coleta informações de ninguém, incluindo crianças."
+        ]
+      },
+      {
+        "title": "Este site",
+        "text": [
+          "Este site é um conjunto de páginas estáticas hospedadas no GitHub Pages. Ele não usa cookies, análises nem recursos de terceiros. O GitHub pode processar dados técnicos, como endereços IP, para entregar e proteger o site; consulte a Declaração de Privacidade do GitHub."
+        ]
+      },
+      {
+        "title": "Alterações",
+        "text": [
+          "Se esta política mudar, a nova versão será publicada nesta página com uma nova data."
+        ]
+      }
+    ],
+    "contact": "Dúvidas sobre privacidade? Escreva para"
+  },
+  "support": {
+    "title": "Suporte",
+    "description": "Ajuda com o NB Classic: carregar filme, fotos de teste, a câmara escura, compras e iPhone Duo.",
+    "intro": "Respostas para as perguntas mais frequentes. Se a sua não estiver aqui, escreva para nós. Todas as mensagens são lidas.",
+    "faq": [
+      {
+        "q": "Como carrego um filme e fotografo?",
+        "a": "Toque no suporte com a caixa do filme, na traseira da câmera, para abrir a Geladeira de filmes, escolha um filme e toque em “Carregar este filme”. Arraste a alavanca de avanço com o polegar para avançar o filme e depois toque no disparador. Avance de novo antes da próxima foto ou desative “Avanço manual” em Ajustes."
+      },
+      {
+        "q": "Como funcionam as fotos de teste grátis?",
+        "a": "Cada filme pago pode ser testado com 3 fotos. As fotos de teste são reveladas e salvas como qualquer outra, sem marca d'água. Depois, você pode comprar o filme no pacote dele ou ter todos os filmes com o Classic Club."
+      },
+      {
+        "q": "Para onde vão minhas fotos?",
+        "a": "Cada foto é revelada na câmara escura: toque na cópia na traseira da câmera. Com “Salvar cópias no Fotos” ativado, que é o padrão, as cópias também são adicionadas à sua fototeca. Quando um rolo termina, ele é rebobinado para a câmara escura."
+      },
+      {
+        "q": "Como restauro as compras em um iPhone novo?",
+        "a": "No NB Classic, abra Ajustes e toque em “Restaurar compras”, ou use “Restaurar compras” no fim da tela do Classic Club. Use a mesma Conta Apple usada na compra."
+      },
+      {
+        "q": "Como cancelo o Classic Club?",
+        "a": "As assinaturas são gerenciadas pela Apple: abra o app Ajustes no iPhone, toque no seu nome, depois em Assinaturas e em NB Classic. Cancele pelo menos 24 horas antes da data de renovação para evitar a próxima cobrança; a assinatura continua ativa até o fim do período pago."
+      },
+      {
+        "q": "Por que ainda ouço o som do obturador do sistema?",
+        "a": "Onde a lei exige um obturador audível, como no Japão e na Coreia, o iOS sempre toca o próprio som de câmera. Nos outros lugares, o NB Classic silencia esse som e toca o obturador mecânico dele. “Sons mecânicos” em Ajustes desliga os sons da própria câmera."
+      },
+      {
+        "q": "O que o NB Classic faz no iPhone Duo?",
+        "a": "Fechado, ele é uma câmera compacta na tela externa. Aberto, o visor e os controles ficam em páginas lado a lado. Deixe-o em pé, meio aberto, e ele vira uma câmera de mesa com timer de 2 segundos, enquanto a tela externa mostra um espelho para quem está sendo fotografado. Esses layouts exigem o iOS 27.1 ou posterior; o “Laboratório de dobra” em Ajustes mostra uma prévia deles em qualquer iPhone."
+      },
+      {
+        "q": "A câmera não abre.",
+        "a": "Verifique se o NB Classic tem permissão para usar a câmera em Ajustes › Privacidade e Segurança › Câmera e feche outros apps que possam estar usando a câmera."
+      },
+      {
+        "q": "Quais iPhones são compatíveis?",
+        "a": "Qualquer iPhone com iOS 26 ou posterior. Os layouts do iPhone Duo exigem o iOS 27.1 ou posterior."
+      }
+    ],
+    "contact_title": "Contato",
+    "contact": "Escreva para {email}. Se algo não estiver funcionando, informe o modelo do seu iPhone e a versão do iOS."
+  }
+}

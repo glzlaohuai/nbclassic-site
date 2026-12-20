@@ -1,0 +1,85 @@
+{
+  "meta": {"lang": "en", "locale": "en_US", "label": "English"},
+  "skip": "Skip to content",
+  "language_label": "Language",
+  "nav": {"films": "Films", "camera": "The camera", "duo": "iPhone Duo", "club": "Classic Club", "support": "Support", "privacy": "Privacy"},
+  "hero": {
+    "cta": "Download on the App Store",
+    "note": "Free to download · 3 films included · No watermark, no ads",
+    "shot_alt": "NB Classic on iPhone: a black leatherette camera back with a chrome top plate, the viewfinder showing a beach, dials, a film box in the memo holder and the shutter release"
+  },
+  "strip_label": "Every film stock, developed by the app",
+  "films": {
+    "free": "Free",
+    "trial": "3 free shots",
+    "print_alt": "{name} sample print"
+  },
+  "camera": {
+    "shot_alt": "The camera's controls: lens and exposure dials, flash and format switches, the frame counter and the shutter",
+    "print_caption": "A full-resolution print on Cine 800T, date stamp included"
+  },
+  "darkroom": {
+    "shot_alt": "The darkroom: rolls of developed prints",
+    "rolls": "Rolls"
+  },
+  "duo": {
+    "cover": "Folded",
+    "book": "Book",
+    "tabletop": "Tabletop",
+    "mirror": "Cover mirror",
+    "cover_alt": "NB Classic on the iPhone Duo cover screen as a compact camera",
+    "book_alt": "Unfolded: the viewfinder on the left page, the controls on the right",
+    "tabletop_alt": "Tabletop: the viewfinder on the raised half, the top deck with dials and a hinge-angle gauge on the table",
+    "mirror_alt": "The cover screen showing the subject a round selfie mirror and the self-timer lamp"
+  },
+  "club": {
+    "card_alt": "Classic Club membership card",
+    "plans_title": "Plans",
+    "cta": "Join from the app"
+  },
+  "foot": {
+    "rights": "© 2026 hiimobapps. Made by one developer.",
+    "contact": "Contact",
+    "apple": "Apple, iPhone and App Store are trademarks of Apple Inc."
+  },
+  "notfound": {
+    "title": "This frame didn't develop",
+    "text": "The page you were looking for isn't here.",
+    "back": "Back to the camera"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "description": "NB Classic collects no personal data. Photos are developed and kept on your iPhone.",
+    "updated": "Last updated: {date}",
+    "intro": "NB Classic is a camera. It takes your photos, develops them on your iPhone and keeps them there. It does not collect, store or share any personal data. There is no account, no advertising and no analytics.",
+    "sections": [
+      {"title": "Camera", "text": ["NB Classic uses the camera only while the app is open, to show the viewfinder and take photos. Every frame is processed on your iPhone; no image ever leaves it."]},
+      {"title": "Your photos", "text": ["Developed rolls are stored inside the app, in the darkroom. When \"Save prints to Photos\" is on, finished prints are also added to your photo library.", "NB Classic only asks for permission to add photos. It cannot see or read your library. Like other app data, the darkroom is included in your iPhone backups, and deleting the app deletes it."]},
+      {"title": "Purchases", "text": ["Purchases and subscriptions are handled by Apple through the App Store. The app only receives, on your iPhone, a record of what you bought so it can unlock it. We never see your name, your payment details or your Apple Account."]},
+      {"title": "No tracking", "text": ["The app contains no analytics, advertising or tracking code and has no server of its own. It works offline; the only network traffic is between your iPhone and Apple when products are loaded, bought or restored."]},
+      {"title": "Settings", "text": ["Your preferences, such as the loaded film, the camera body and the date-back style, and the number of trial shots you have used are stored on your iPhone only."]},
+      {"title": "Children", "text": ["NB Classic does not collect information from anyone, including children."]},
+      {"title": "This website", "text": ["This site is a set of static pages hosted on GitHub Pages. It uses no cookies, analytics or third-party resources. GitHub may process technical data such as IP addresses to deliver and protect the site; see the GitHub Privacy Statement."]},
+      {"title": "Changes", "text": ["If this policy changes, the new version will be published on this page with a new date."]}
+    ],
+    "contact": "Questions about privacy? Write to"
+  },
+  "support": {
+    "title": "Support",
+    "description": "Help with NB Classic: loading film, trial shots, the darkroom, purchases and iPhone Duo.",
+    "intro": "Answers to the questions people ask most. If yours isn't here, write to us. Every message is read.",
+    "faq": [
+      {"q": "How do I load a film and shoot?", "a": "Tap the memo holder on the camera back to open the Film Fridge, choose a film and tap \"Load this film\". Drag the advance lever with your thumb to wind on, then press the shutter. Wind on again before the next frame, or turn off \"Wind on by hand\" in Settings."},
+      {"q": "How do the free trial shots work?", "a": "Every paid film can be tried for 3 shots. Trial photos develop and save like any others, with no watermark. Afterwards the film can be bought in its pack, or you get every film with Classic Club."},
+      {"q": "Where do my photos go?", "a": "Each frame develops into the darkroom: tap the print on the camera back. With \"Save prints to Photos\" on, which is the default, prints are also added to your photo library. When a roll is finished, it rewinds into the darkroom."},
+      {"q": "How do I restore purchases on a new iPhone?", "a": "In NB Classic, open Settings and tap \"Restore purchases\", or use \"Restore purchases\" at the bottom of the Classic Club screen. Use the same Apple Account you bought with."},
+      {"q": "How do I cancel Classic Club?", "a": "Subscriptions are managed by Apple: open the Settings app on your iPhone, tap your name, then Subscriptions, then NB Classic. Cancel at least 24 hours before the renewal date to avoid the next charge; the membership stays active until the end of the period you paid for."},
+      {"q": "Why do I still hear the system shutter sound?", "a": "Where the law requires an audible shutter, such as in Japan and Korea, iOS always plays its own camera sound. Elsewhere NB Classic mutes it and plays its mechanical shutter instead. \"Mechanical sounds\" in Settings turns the camera's own sounds off."},
+      {"q": "What does NB Classic do on iPhone Duo?", "a": "Folded, it is a compact camera on the cover screen. Unfolded, the viewfinder and the controls sit on facing pages. Stand it up half-open for a tabletop camera with a 2-second self-timer, while the cover screen shows your subject a mirror. These layouts need iOS 27.1 or later; Fold Lab in Settings previews them on any iPhone."},
+      {"q": "The camera won't start.", "a": "Check that NB Classic is allowed to use the camera in Settings › Privacy & Security › Camera, and close other apps that may be using it."},
+      {"q": "Which iPhones are supported?", "a": "Any iPhone with iOS 26 or later. The iPhone Duo layouts need iOS 27.1 or later."}
+    ],
+    "contact_title": "Contact",
+    "contact": "Write to {email}. If something isn't working, include your iPhone model and iOS version."
+  }
+}

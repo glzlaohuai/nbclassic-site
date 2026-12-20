@@ -1,0 +1,97 @@
+{
+  "territories": [
+    "BR",
+    "US"
+  ],
+  "name": "NB Classic: Câmera Analógica",
+  "subtitle": "Filme retrô e filtros vintage",
+  "keywords": "descartável,granulado,efeito,data,instantânea,antiga,35mm,vazamento,luz,fotografia,90s,flash,poses",
+  "promotionalText": "Avance, dispare, avance. Uma telemétrica dos anos 70 no bolso, com 13 filmes originais, granulação, vazamentos de luz e a data laranja. Sem marca d'água e sem anúncios.",
+  "description": "O NB Classic é uma câmera analógica retrô para iPhone com a cara e o toque de uma telemétrica dos anos 70. Carregue um rolo, avance o filme com o polegar, dispare e veja o contador girar. Cada foto é revelada com o caráter de um filme de verdade: cor, granulação, halo e a data laranja.\n\n13 FILMES ORIGINAIS\n• Três filmes grátis para começar: cor quente do dia a dia, cor fria de rua e o clássico preto e branco\n• Cine 800T: filme de cinema para tungstênio, com um brilho vermelho em volta das luzes\n• Faded '98: um rolo vencido achado numa gaveta, com tons magenta e tudo\n• Instant Color e Instant Mono, com a moldura branca de instantânea\n• E ainda filmes de retrato, cromo, verão, processo cruzado, sépia e preto e branco puxado\nO que você vê no visor é exatamente o que é revelado.\n\nUMA CÂMERA PARA SENTIR NA MÃO\n• Alavanca de avanço para o polegar, seletores serrilhados e disparador cromado\n• Contador de poses sob o vidro e um suporte com a aba da caixa do seu filme\n• Sons mecânicos de obturador e de avanço, com resposta tátil\n• Os botões de volume e o Controle da Câmera também disparam\n\nO VISUAL VINTAGE, DO JEITO CERTO\n• Granulação do filme na escala do quadro, com halo e brilho nas altas luzes\n• Vazamentos de luz, vinheta da lente e data de sete segmentos\n• 35 mm, quadrado e dípticos em meio quadro\n• Molduras de cópia de laboratório, tira de negativo e instantânea\n• Data na foto com máquina do tempo: qualquer ano de 1970 a 2099\n\nROLOS E CÂMARA ESCURA\nFotografe rolos de 24 ou 36 poses. Quando um rolo acaba, ele é rebobinado para a câmara escura, onde suas cópias ficam penduradas para secar. Salve no app Fotos em resolução máxima, sem marca d'água.\n\nFEITA PRIMEIRO PARA IPHONE DUO\nFechado, é uma câmera compacta na tela externa. Aberto, o visor e os controles ficam em páginas lado a lado. Deixe-o em pé, meio aberto, e ele vira uma câmera de mesa com timer, enquanto a tela externa se torna um espelho de selfie para quem está sendo fotografado. Em qualquer outro iPhone com iOS 26, é uma câmera compacta na sua mão.\n\nPRIVACIDADE DESDE O INÍCIO\nSuas fotos ficam no seu iPhone. Sem conta, sem anúncios, sem rastreamento. O NB Classic só pede permissão para adicionar fotos à sua fototeca, nunca para ver o que há nela.\n\nCLASSIC CLUB\nA câmera, três filmes e o corpo Preto clássico são grátis, e cada filme pago vem com 3 fotos de teste grátis. Compre pacotes de filmes e corpos de câmera separadamente ou entre para o Classic Club e tenha todos os filmes e corpos, além de meio quadro, controle de vazamentos de luz, data na foto com máquina do tempo, rolos de 36 poses, molduras de tira de negativo e instantânea, e os novos filmes assim que forem lançados.\n• Classic Club Anual, com 1 semana de teste grátis\n• Classic Club Mensal\n• Classic Club Vitalício: pague uma vez e é seu para sempre\nAs assinaturas são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual. O pagamento é cobrado na sua Conta Apple quando você confirma a compra ou, no caso de teste gratuito, quando o teste termina. Gerencie ou cancele a qualquer momento nos ajustes da sua conta da App Store.\n\nOs nomes dos filmes e a arte das caixas são originais do NB Classic e não representam produtos reais.\n\nTermos de Uso: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de Privacidade: https://nbclassic.hiimobapps.cn/pt-br/privacy.html",
+  "marketingUrl": "https://nbclassic.hiimobapps.cn/pt-br/",
+  "supportUrl": "https://nbclassic.hiimobapps.cn/pt-br/support.html",
+  "privacyPolicyUrl": "https://nbclassic.hiimobapps.cn/pt-br/privacy.html",
+  "nameCandidates": [
+    {
+      "name": "NB Classic: Câmera Analógica",
+      "subtitle": "Filme retrô e filtros vintage",
+      "rationale": "Recommended: 'câmera analógica' is the standard Brazilian term and the phrase local competitors localize to (ROLLIE'S, KUNI Cam, Vinta Cam, Cozzy, Grayn); the subtitle adds filme, retrô, filtros and vintage, so 'câmera retrô', 'câmera vintage' and 'câmera de filme' are covered across fields."
+    },
+    {
+      "name": "NB Classic: Câmera Retrô",
+      "subtitle": "Analógica de filme e vintage",
+      "rationale": "Mirrors the English 'Retro', but 'câmera retrô' results are dominated by Dazz Cam (137k ratings), 1998 Cam and OldRoll."
+    },
+    {
+      "name": "NB Classic: Câmera de Filme",
+      "subtitle": "Retrô, analógica e vintage",
+      "rationale": "Literal 'film camera'; fewer competitors and probably lower volume."
+    }
+  ],
+  "keywordResearch": [
+    {
+      "term": "câmera analógica",
+      "country": "BR",
+      "source": "Public App Store search (asc apps public search), BR storefront, 2026-12-20: Dazz Cam, 1998 Cam, OldRoll, Huji, ProCCD, NeoFilm, ROLLIE'S: Câmera Analógica, Film Cam - Câmera vintage, CALLA, Yuzu Cam, DAZE CAM; also KUNI Cam: Câmera analógica, Vinta Cam - Câmera Analógica, Cozzy, Grayn in related queries. Chosen for the name. No search-volume tool used; popularity and difficulty unknown (hypothesis).",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "câmera retrô",
+      "country": "BR",
+      "source": "Public App Store search (asc apps public search), BR storefront, 2026-12-20: Dazz Cam, 1998 Cam – Disposable Camera, ProCCD, OldRoll, Huji, Rarevision VHS, 101cam, VHS Cam: Câmera Vintage, Câmera Retrô Y2K; same apps for 'camera retro' without accents. 'retrô' in the subtitle. No search-volume tool used; popularity and difficulty unknown (hypothesis).",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "câmera vintage",
+      "country": "BR",
+      "source": "Public App Store search (asc apps public search), BR storefront, 2026-12-20: Dazz Cam, 1998 Cam, OldRoll, ProCCD, 101cam, Kapi Cam, Huji, KUNI Cam, Esti. 'vintage' in the subtitle. No search-volume tool used; popularity and difficulty unknown (hypothesis).",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "câmera de filme",
+      "country": "BR",
+      "source": "Public App Store search (asc apps public search), BR storefront, 2026-12-20: HazeCam: câmera de filme, 101cam - Câmera filme digital, Retro Cam, VNTG, Kamon, FotoX: Câmera De Filme Vintage. 'filme' in the subtitle. No search-volume tool used; popularity and difficulty unknown (hypothesis).",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "câmera descartável",
+      "country": "BR",
+      "source": "Public App Store search (asc apps public search), BR storefront, 2026-12-20: ism, Party Cam, Roll Cam, POV – Disposable Camera Events, DisCam, Revel, Haze Cam, VNTG, Snap it. Keyword 'descartável'. No search-volume tool used; popularity and difficulty unknown (hypothesis).",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "filtros vintage",
+      "country": "BR",
+      "source": "Public App Store search (asc apps public search), BR storefront, 2026-12-20: 1998 Cam, Dazz Cam, Tezza, Prequel: Filtros para Fotos, VSCO, Esti, OldRoll. 'filtros' in the subtitle. No search-volume tool used; popularity and difficulty unknown (hypothesis).",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "granulado / data na foto / câmera instantânea",
+      "country": "BR",
+      "source": "Public App Store search (asc apps public search), BR storefront, 2026-12-20: 'granulado' returns editors (Lightroom, VSCO, Snapseed) plus 1998 Cam and Dazz; 'data na foto' returns timestamp apps and 1998 Cam; 'câmera instantânea' returns small instant-camera apps. Keywords granulado, data, instantânea. No search-volume tool used; popularity and difficulty unknown (hypothesis).",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "meio quadro",
+      "country": "BR",
+      "source": "Not searched (rate-limited, see ru). Half-frame is called 'meio quadro' in the copy; left out of the keywords for lack of room. No search-volume tool used; popularity and difficulty unknown (hypothesis).",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    }
+  ]
+}

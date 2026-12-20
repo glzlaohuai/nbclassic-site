@@ -1,0 +1,96 @@
+{
+  "territories": [
+    "ES"
+  ],
+  "name": "NB Classic: Cámara Analógica",
+  "subtitle": "Carrete retro, filtros vintage",
+  "keywords": "desechable,película,grano,efecto,fecha,instantánea,antigua,35mm,fugas,luz,fotografía,90s,flash",
+  "promotionalText": "Avanza, dispara, avanza. Una telemétrica de los 70 en el bolsillo, con 13 películas originales, grano, fugas de luz y la fecha naranja. Sin marcas de agua ni anuncios.",
+  "description": "NB Classic es una cámara analógica retro para iPhone con el aspecto y el tacto de una telemétrica de los años 70. Carga un carrete, avanza la película con el pulgar, dispara y mira cómo gira el contador. Cada foto se revela con el carácter de una película de verdad: color, grano, halo y la fecha naranja.\n\n13 PELÍCULAS ORIGINALES\n• Tres películas gratis para empezar: color cálido para el día a día, color frío de calle y el blanco y negro clásico\n• Cine 800T: película de cine para tungsteno que brilla en rojo alrededor de las luces\n• Faded '98: un carrete caducado que apareció en un cajón, con sus dominantes magenta y todo\n• Instant Color e Instant Mono, con el marco blanco de instantánea\n• Y además, películas de retrato, diapositiva, verano, proceso cruzado, sepia y blanco y negro forzado\nLo que ves en el visor es exactamente lo que se revela.\n\nUNA CÁMARA QUE SE SIENTE EN LA MANO\n• Palanca de avance para el pulgar, diales moleteados y disparador cromado\n• Contador de fotos tras un cristal y un portanotas con la solapa de la caja de tu película\n• Sonidos mecánicos de obturador y de avance, con respuesta háptica\n• Los botones de volumen y el Control de Cámara también disparan\n\nLA ESTÉTICA VINTAGE, BIEN HECHA\n• Grano de película a escala del fotograma, con halo y resplandor en las altas luces\n• Fugas de luz, viñeteado del objetivo y fecha de siete segmentos\n• 35 mm, cuadrado y dípticos de medio fotograma\n• Marcos de copia de laboratorio, tira de negativo e instantánea\n• Fechador con máquina del tiempo: imprime cualquier año de 1970 a 2099\n\nCARRETES Y CUARTO OSCURO\nDispara carretes de 24 o 36 fotos. Cuando terminas uno, se rebobina al cuarto oscuro, donde tus copias se cuelgan a secar. Guárdalas en Fotos a resolución completa y sin marcas de agua.\n\nHECHA PRIMERO PARA IPHONE DUO\nPlegado, es una cámara compacta en la pantalla exterior. Desplegado, el visor y los controles quedan en páginas enfrentadas. Ponlo de pie medio abierto y se convierte en una cámara de mesa con temporizador, mientras la pantalla exterior le ofrece un espejo para selfies a quien posa. En cualquier otro iPhone con iOS 26 es una cámara compacta en tu mano.\n\nPRIVADA POR DISEÑO\nTus fotos se quedan en tu iPhone. Sin cuenta, sin anuncios, sin rastreo. NB Classic solo pide permiso para añadir fotos a tu fototeca, nunca para leerla.\n\nCLASSIC CLUB\nLa cámara, tres películas y el cuerpo Negro clásico son gratis, y cada película de pago incluye 3 fotos de prueba gratis. Compra colecciones de películas y cuerpos de cámara por separado, o únete al Classic Club para tener todas las películas y cuerpos, además de medio fotograma, control de fugas de luz, el fechador con máquina del tiempo, carretes de 36 fotos, marcos de tira de negativo e instantánea, y las películas nuevas en cuanto salgan.\n• Classic Club Anual, con 1 semana de prueba gratis\n• Classic Club Mensual\n• Classic Club Vitalicio: pagas una vez y es tuyo para siempre\nLas suscripciones se renuevan automáticamente a menos que se cancelen al menos 24 horas antes de que finalice el periodo actual. El pago se cargará en tu Cuenta de Apple al confirmar la compra o, si hay una prueba gratuita, cuando esta finalice. Puedes gestionarlas o cancelarlas en cualquier momento en los ajustes de tu cuenta del App Store.\n\nLos nombres de las películas y el diseño de las cajas son originales de NB Classic y no representan productos reales.\n\nTérminos de uso: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nPolítica de privacidad: https://nbclassic.hiimobapps.cn/es/privacy.html",
+  "marketingUrl": "https://nbclassic.hiimobapps.cn/es/",
+  "supportUrl": "https://nbclassic.hiimobapps.cn/es/support.html",
+  "privacyPolicyUrl": "https://nbclassic.hiimobapps.cn/es/privacy.html",
+  "nameCandidates": [
+    {
+      "name": "NB Classic: Cámara Analógica",
+      "subtitle": "Carrete retro, filtros vintage",
+      "rationale": "Recommended: keeps the NB Classic brand and leads with 'cámara analógica', the phrase Spanish competitors localize their names to (9 of the top 12 for that query in ES); the subtitle adds retro, vintage, filtros and the Spain-only 'carrete'."
+    },
+    {
+      "name": "NB Classic: Cámara Retro",
+      "subtitle": "Analógica de carrete y vintage",
+      "rationale": "Shorter and closest to the English 'Retro Film Camera', but the 'cámara retro' results are dominated by big English-named apps (Dazz Cam, 1998 Cam, OldRoll, Huji)."
+    },
+    {
+      "name": "NB Classic: Cámara de Carrete",
+      "subtitle": "Analógica, retro y vintage",
+      "rationale": "The most colloquial Spain wording; only small apps use it (Latitude, cam36, FilmLog, CAM35), which suggests lower volume. Worth an A/B later, not the default."
+    }
+  ],
+  "keywordResearch": [
+    {
+      "term": "cámara analógica",
+      "country": "ES",
+      "source": "Public App Store search (asc apps public search), ES storefront, 2026-12-20: Dazz Cam first, then 9 apps named '<Brand>: Cámara Analógica' (ISO125, FRAME 37, FilmCam 36, Inédito, Analogue, FocalWell, Rayon, Cozzy, SnapBlend). Chosen for the name. No search-volume tool used; popularity and difficulty unknown (hypothesis).",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "cámara retro",
+      "country": "ES",
+      "source": "Public App Store search (asc apps public search), ES storefront, 2026-12-20: Dazz Cam, 1998 Cam, OldRoll, Huji Cam, Rarevision VHS, Retrica: Estudio Cámara Retro, ProCCD, Retro Cam: Filtros para Fotos. 'retro' placed in the subtitle so name + subtitle cover 'cámara retro'. No search-volume tool used; popularity and difficulty unknown (hypothesis).",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "cámara vintage",
+      "country": "ES",
+      "source": "Public App Store search (asc apps public search), ES storefront, 2026-12-20: Dazz Cam, 1998 Cam, OldRoll, ProCCD, Huji, West, DAZE CAM, Kamon - camara vintage, Rumi Cam, VNTG: Cámara Vintage. 'vintage' in the subtitle. No search-volume tool used; popularity and difficulty unknown (hypothesis).",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "cámara de carrete",
+      "country": "ES",
+      "source": "Public App Store search (asc apps public search), ES storefront, 2026-12-20: Latitude: Cámara de Carrete, VNTG, Colourtone, cam36: cámara de carrete, FilmLog: Cámara de Carrete, MiCarrete, CAM35: Cámara de carrete 35mm. Spain's word for a film roll; 'carrete' in the subtitle. 'cámara de rollo' in ES returns mostly unrelated photo-cleaner apps, so 'rollo' is left to es-MX. No search-volume tool used; popularity and difficulty unknown (hypothesis).",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "filtros vintage",
+      "country": "ES",
+      "source": "Public App Store search (asc apps public search), ES storefront, 2026-12-20: Tezza, Dazz Cam, Esti: Filtro Vintage para Foto, 1998 Cam, VSCO, Prequel: filtros para fotos, Retro Cam: Filtros para Fotos. 'filtros' in the subtitle (the film stocks work as live filters). No search-volume tool used; popularity and difficulty unknown (hypothesis).",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "cámara desechable",
+      "country": "ES",
+      "source": "Public App Store search (asc apps public search), ES storefront, 2026-12-20: about a dozen small apps named '… Cámara Desechable' (DisCam, Reveal, Roll Cam, Candid, MiCarrete, Party Cam). Keyword 'desechable' for the date-stamp/flash disposable look. No search-volume tool used; popularity and difficulty unknown (hypothesis).",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "fugas de luz / fecha en la foto / cámara instantánea / grano",
+      "country": "ES",
+      "source": "Public App Store search (asc apps public search), ES storefront, 2026-12-20: each returns small single-feature apps (light-leak effects, date stampers, instant cameras); 'grano' alone is noisy (coffee, acne apps). Kept as feature keywords: fugas, luz, fecha, instantánea, grano. No search-volume tool used; popularity and difficulty unknown (hypothesis).",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "medio formato",
+      "country": "ES",
+      "source": "Public App Store search (asc apps public search), ES storefront, 2026-12-20: unrelated results (meditation, medicine) and it means medium format, not half-frame; half-frame is called 'medio fotograma' in the copy and not used as a keyword. No search-volume tool used; popularity and difficulty unknown (hypothesis).",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    }
+  ]
+}

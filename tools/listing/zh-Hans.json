@@ -1,0 +1,45 @@
+{
+  "territories": [
+    "CN",
+    "SG",
+    "MY"
+  ],
+  "name": "NB胶片机 - 复古胶片相机·拍立得",
+  "subtitle": "半格 日期印 漏光颗粒 怀旧滤镜",
+  "keywords": "胶卷,一次性相机,傻瓜相机,旁轴,135,日系,港风,氛围感,时间戳,暗房,菲林,老照片,胶片感,底片,文艺,ins,光晕,暗角,黑白,电影感,质感,y2k,千禧,90年代,中古,机械快门,过片,自拍",
+  "promotionalText": "装片、过片、按快门。一台揣进口袋的 70 年代旁轴相机：13 款原创胶卷、颗粒、漏光和橙色日期印。不加水印，没有广告。",
+  "description": "NB 胶片机是一台复古胶片相机，外观和手感都像 1970 年代的旁轴相机。装上胶卷，用拇指扳动过片扳手，按下快门，看计数窗一格格转动。每一张照片都带着真实的胶片质感：色彩、颗粒、光晕，还有橙色的日期印。\n\n13 款原创胶卷\n• 三款免费胶卷：温暖的日常彩色、清冷的街拍彩色和经典黑白\n• Cine 800T：灯光型电影胶卷，灯光周围泛起红色光晕\n• Faded '98：抽屉里翻出的过期胶卷，品红偏色也是味道\n• Instant Color 与 Instant Mono，自带拍立得白色相纸边框\n• 还有人像、正片、日系夏日、正片负冲、棕调与增感黑白胶卷\n取景器里看到的，就是冲洗出来的样子。\n\n一台摸得着的相机\n• 拇指扳动的过片扳手、滚花拨盘和镀铬快门按钮\n• 玻璃后的计数窗，备忘夹里插着胶卷盒的盒盖\n• 机械快门声与过片声，配合触感反馈\n• 音量键和相机控制按钮也能按下快门\n\n地道的复古味\n• 按画幅大小模拟的胶片颗粒，高光处的光晕与柔光\n• 漏光、镜头暗角和七段数码日期印\n• 35 毫米、方画幅与半格双联\n• 冲印白边、胶片条与拍立得相纸边框\n• 时光机日期：1970 到 2099 年任选\n\n胶卷与暗房\n每卷 24 张或 36 张。一卷拍完会自动倒片送进暗房，冲好的照片挂在那里晾干。可以全分辨率存入相册，永远不加水印。\n\n为 iPhone Duo 而生\n合上时，它是外屏上的一台便携相机；展开后，取景器和操控分列左右两页；半开立在桌上，就成了带自拍定时的桌面相机，外屏还会给被摄者当自拍镜。在其他运行 iOS 26 的 iPhone 上，它是握在手里的一台小相机。\n\n隐私为先\n照片只保存在你的 iPhone 上。无需账号，没有广告，不做追踪。NB 胶片机只申请向相册添加照片，从不读取你的相册。\n\n经典俱乐部\n相机本身、三款胶卷和经典黑机身免费，每款付费胶卷都能免费试拍 3 张。你可以单独购买胶卷包和机身，也可以加入经典俱乐部，获得全部胶卷与机身，以及半格、漏光控制、时光机日期、36 张长卷、胶片条与拍立得边框，并持续获得新上架的胶卷。\n• 经典俱乐部 · 年度，首周免费试用\n• 经典俱乐部 · 月度\n• 经典俱乐部 · 终身：一次付费，永久拥有\n订阅会自动续期，除非在当前周期结束前至少 24 小时取消。确认购买时将通过你的 Apple 账户付款；如有免费试用，则在试用结束时付款。你可以随时在 App Store 账户设置中管理或取消订阅。\n\n胶卷名称与包装设计均为 NB 胶片机原创，不代表任何真实产品。\n\n使用条款：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\n隐私政策：https://nbclassic.hiimobapps.cn/zh/privacy.html",
+  "marketingUrl": "https://nbclassic.hiimobapps.cn/zh/",
+  "supportUrl": "https://nbclassic.hiimobapps.cn/zh/support.html",
+  "privacyPolicyUrl": "https://nbclassic.hiimobapps.cn/zh/privacy.html",
+  "nameCandidates": [
+    {
+      "name": "NB胶片机 - 复古胶片相机·拍立得",
+      "subtitle": "半格 日期印 漏光颗粒 怀旧滤镜",
+      "rationale": "用户 2026-12-20 选定：保留 NB 胶片机品牌，名称覆盖“复古/胶片相机/拍立得”，副标题覆盖半格、日期印、漏光、颗粒、怀旧、滤镜等真实功能。"
+    },
+    {
+      "name": "复古胶片相机 - NB胶片机",
+      "subtitle": "拍立得 半格 日期印 漏光颗粒",
+      "rationale": "关键词前置，品牌靠后；未选。"
+    }
+  ],
+  "keywordResearch": [
+    {
+      "term": "复古胶片相机",
+      "country": "US (zh-Hans results)",
+      "source": "asc apps public search '复古胶片相机' US storefront, 2026-12-20: Dazz Cam, OldRoll, NORY, Noka复古相机, FIMO, Kada Cam. No volume data.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "(keyword budget)",
+      "country": "all",
+      "source": "ASC accepted and stored a 100-character / 224-byte zh-Hans keyword string via the API on 2026-12-20 (asc localizations update, read back intact), so CJK and Cyrillic keywords use the 100-character budget. Terms added for that budget are unmeasured hypotheses.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "territories": [
+    "IT",
+    "CH"
+  ],
+  "name": "NB Classic: Fotocamera Retrò",
+  "subtitle": "Analogica vintage a pellicola",
+  "keywords": "usa e getta,rullino,filtri,grana,istantanea,mezzo formato,data,camera,foto,35mm,effetti,cam,vecchia",
+  "promotionalText": "Carica, scatta, carica. Una fotocamera anni ’70 in tasca: 13 pellicole originali, grana, infiltrazioni di luce e la data arancione. Niente filigrana, niente pubblicità.",
+  "description": "NB Classic è una fotocamera retrò a pellicola per iPhone, con l’aspetto e il feeling di una fotocamera a telemetro degli anni Settanta. Carica un rullino, fai avanzare la pellicola col pollice, scatta e guarda il contapose girare. Ogni scatto si sviluppa con il vero carattere della pellicola: colore, grana, alone e la data arancione impressa.\n\n13 PELLICOLE ORIGINALI\n• Tre pellicole gratuite per iniziare: colori caldi di tutti i giorni, colori freddi per la fotografia di strada e un classico bianco e nero\n• Cine 800T: pellicola cinema al tungsteno, con un alone rosso attorno alle luci\n• Faded '98: un rullino scaduto trovato in un cassetto, dominanti magenta comprese\n• Instant Color e Instant Mono, con la cornice bianca delle istantanee\n• E poi ritratto, diapositiva, estate, sviluppo incrociato, seppia e bianco e nero tirato\nQuello che vedi nel mirino è esattamente ciò che verrà sviluppato.\n\nUNA FOTOCAMERA DA TOCCARE CON MANO\n• Leva di avanzamento sotto il pollice, ghiere zigrinate e pulsante di scatto cromato\n• Contapose sotto vetro e un portamemo con il lembo della scatola della pellicola\n• Suoni meccanici di otturatore e avanzamento, con feedback aptico\n• Anche i tasti del volume e il Controllo fotocamera fanno scattare\n\nIL LOOK VINTAGE, FATTO COME SI DEVE\n• Grana proporzionata al fotogramma, con alone e bagliore sulle alte luci\n• Infiltrazioni di luce, vignettatura dell’obiettivo e data a sette segmenti\n• 35 mm, quadrato e dittici in mezzo formato\n• Cornici stampa da laboratorio, striscia di pellicola e istantanea\n• Dorso datario con macchina del tempo: qualsiasi anno dal 1970 al 2099\n\nRULLINI E CAMERA OSCURA\nScatta rullini da 24 o 36 pose. Finito il rullino, si riavvolge e va in camera oscura, dove le tue stampe restano appese ad asciugare. Salvale in Foto alla massima risoluzione, mai con filigrana.\n\nPENSATA PRIMA DI TUTTO PER IPHONE DUO\nDa chiuso è una compatta sullo schermo esterno. Da aperto, mirino e comandi stanno su pagine a fronte. Mezzo aperto e in piedi diventa una fotocamera da tavolo con autoscatto, mentre lo schermo esterno offre al soggetto uno specchio per i selfie. Su qualsiasi altro iPhone con iOS 26 è una compatta da tenere in mano.\n\nPRIVACY PER PRINCIPIO\nLe tue foto restano sul tuo iPhone. Nessun account, nessuna pubblicità, nessun tracciamento. NB Classic chiede solo di aggiungere foto alla tua libreria, mai di leggerla.\n\nCLASSIC CLUB\nLa fotocamera, tre pellicole e il corpo Nero classico sono gratuiti, e ogni pellicola a pagamento include 3 scatti di prova gratuiti. Acquista pacchetti di pellicole e corpi macchina singolarmente, oppure unisciti al Classic Club per avere tutte le pellicole e tutti i corpi macchina, più mezzo formato, infiltrazioni di luce regolabili, data con macchina del tempo, rullini da 36 pose, cornici pellicola e istantanea e le nuove pellicole appena escono.\n• Classic Club Annuale, con 1 settimana di prova gratuita\n• Classic Club Mensile\n• Classic Club a vita: paghi una volta, è tuo per sempre\nGli abbonamenti si rinnovano automaticamente, a meno che non vengano disdetti almeno 24 ore prima della fine del periodo in corso. Il pagamento viene addebitato sul tuo Account Apple alla conferma dell’acquisto oppure, in caso di prova gratuita, al termine della prova. Puoi gestire o disdire gli abbonamenti in qualsiasi momento nelle impostazioni del tuo account App Store.\n\nI nomi delle pellicole e la grafica delle confezioni sono originali di NB Classic e non rappresentano prodotti reali.\n\nCondizioni d’uso: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/\nInformativa sulla privacy: https://nbclassic.hiimobapps.cn/it/privacy.html",
+  "marketingUrl": "https://nbclassic.hiimobapps.cn/it/",
+  "supportUrl": "https://nbclassic.hiimobapps.cn/it/support.html",
+  "privacyPolicyUrl": "https://nbclassic.hiimobapps.cn/it/privacy.html",
+  "nameCandidates": [
+    {
+      "name": "NB Classic: Fotocamera Retrò",
+      "subtitle": "Analogica vintage a pellicola",
+      "rationale": "Proposed (awaiting user approval). Follows the approved pattern (brand + retro + camera, like de/fr/en/ja/ko/zh-Hant). 'Fotocamera' is the head noun of Italian local names; the 'fotocamera retrò' results are led by exact-name matches with few ratings, so the term looks winnable. The subtitle adds 'fotocamera vintage/analogica/a pellicola' without repeating name words."
+    },
+    {
+      "name": "NB Classic: Fotocamera Vintage",
+      "subtitle": "Retrò e analogica, a pellicola",
+      "rationale": "'Fotocamera vintage' is the phrase the strongest local apps use (VNTG: Fotocamera Vintage, KUNI Cam: Fotocamera vintage), so it may have the highest volume, but the results are crowded with big incumbents (Dazz, OldRoll, 1998 Cam, Huji) and it breaks the cross-market 'retro' naming. Strong alternative if the user prefers it."
+    },
+    {
+      "name": "NB Classic: Analogica Retrò",
+      "subtitle": "Fotocamera vintage a pellicola",
+      "rationale": "Mirrors the French 'Argentique Rétro', but 'analogica' on its own is an ambiguous query (analog clock apps appear in its results)."
+    }
+  ],
+  "keywordResearch": [
+    {
+      "term": "fotocamera retrò / fotocamera retro",
+      "country": "IT",
+      "source": "Public App Store search (asc apps public search, IT storefront), 2026-12-20: led by exact-name small apps (Fotocamera Retro, Rumi Cam - Fotocamera Retro, Y2K Cam 2003: Fotocamera Retrò) with VNTG and KUNI Cam also present; 'retro' and 'retrò' return the same apps (accent folded). Placement: proposed name. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "fotocamera vintage",
+      "country": "IT",
+      "source": "Public App Store search (asc apps public search, IT storefront), 2026-12-20: Dazz Cam, OldRoll, 1998 Cam, Huji Cam, NOMO CAM, KUNI Cam: Fotocamera vintage, VNTG: Fotocamera Vintage. Placement: subtitle (alt. name). No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "fotocamera analogica / analogica",
+      "country": "IT",
+      "source": "Public App Store search (asc apps public search, IT storefront), 2026-12-20: 1998 Cam, Retrica, Dazz, OldRoll, VNTG, small '…: Fotocamera Analogica' apps; 'analogica' alone also returns analog clocks. Placement: subtitle. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "pellicola / fotocamera a pellicola",
+      "country": "IT",
+      "source": "Public App Store search (asc apps public search, IT storefront), 2026-12-20: Phold: Fotocamera a pellicola, RetroShot - Camera a pellicola, West - Pellicola & Effetti, Kamon. Placement: subtitle. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "usa e getta / fotocamera usa e getta",
+      "country": "IT",
+      "source": "Public App Store search (asc apps public search, IT storefront), 2026-12-20: event photo-sharing apps (Reveal, DisCam, Glimt) plus temp-mail apps: mixed intent. Placement: keywords. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "rullino",
+      "country": "IT",
+      "source": "Public App Store search (asc apps public search, IT storefront), 2026-12-20: film apps (INSPR: Fotocamera a Rullino, Latens) mixed with camera-roll cleaners. Placement: keywords. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "filtri vintage / filtri retrò",
+      "country": "IT",
+      "source": "Public App Store search (asc apps public search, IT storefront), 2026-12-20: 1998 Cam, Dazz, Tezza, OldRoll, Prequel, RetroCam filtri & effetti foto, 1967: Filtri ed effetti Retro. Placement: keywords ('filtri', 'effetti'). No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "grana",
+      "country": "IT",
+      "source": "Public App Store search (asc apps public search, IT storefront), 2026-12-20: mixed (finance apps named Grana; VSCO; WILD SHOT - Foto Filtro Grana). Real feature. Placement: keywords. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "fotocamera istantanea",
+      "country": "IT",
+      "source": "Public App Store search (asc apps public search, IT storefront), 2026-12-20: small apps (Fotocamera istantanea, Poly, pola); the app has an Instant pack. Placement: keywords ('istantanea'). No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "mezzo formato / 35mm",
+      "country": "IT",
+      "source": "Public App Store search (asc apps public search, IT storefront), 2026-12-20: 'mezzo formato': two results only; '35mm': LUZMO, Dazz, Huji, 1998 Cam. Real features. Placement: keywords. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    },
+    {
+      "term": "macchina fotografica vintage",
+      "country": "IT",
+      "source": "Public App Store search (asc apps public search, IT storefront), 2026-12-20: generic, mixed results (Fotocamera, Vintage Camera: Analog Film, Vintify). Not used: two long tokens would take a fifth of the keyword budget. No search-volume data; placement is a hypothesis.",
+      "date": "2026-12-20",
+      "popularity": null,
+      "difficulty": null
+    }
+  ]
+}
